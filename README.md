@@ -1,9 +1,14 @@
 # ☁️ Hospedagem Serverless na AWS com Amazon S3 (Static Website Hosting)
 
-![AWS](https://shields.io)
-![Amazon S3](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
+<div style="display: inline_block"><br>
+ <img align="center" alt="AWS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg">
+
+
+  <img align="center" alt="HTML5" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+ <img align="center" alt="CSS3" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+</div>
+
+
 
 > Projeto prático desenvolvido durante a formação em **Fundamentos de Computação em Nuvem** da **Escola da Nuvem**, focado na hospedagem de uma página web estática utilizando armazenamento em nuvem escalável e políticas granulares de controle de acesso.
 
@@ -68,13 +73,13 @@ Inicialmente, a arquitetura foi desenhada para utilizar o **Amazon CloudFront** 
 > *Nota: Como o projeto foi executado no ambiente de laboratório educacional (AWS Academy/Canvas), os recursos são encerrados automaticamente ao fim da sessão. As capturas abaixo comprovam o provisionamento e funcionamento da arquitetura.*
 
 ### 1. Aplicação no ar via S3 Website Endpoint
-![Aplicação no ar](./prints/site-s3.png)
+![Aplicação no ar](prints/site-s3.png.png)
 
 ### 2. Bucket Policy de Leitura Aplicada
-![Bucket Policy S3](./prints/s3-policy.png)
+![Bucket Policy S3](prints/s3-policy.png.png)
 
 ### 3. Static Website Hosting Ativado
-![Static Website Hosting](./prints/s3-properties.png)
+![Static Website Hosting](prints/s3-properties.png.png)
 
 ---
 
