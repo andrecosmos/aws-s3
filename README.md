@@ -1,10 +1,11 @@
 # ☁️ Hospedagem Serverless na AWS com Amazon S3 (Static Website Hosting)
 
-![AWS](img.shields.io/badge/AWS-Cloud-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Amazon S3](img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
-![HTML5](img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
- <img align="center" alt="HTML5" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+<div style="display: inline_block"><br>
+  <img align="center" alt="AWS" height="35" width="45" src="https://githubusercontent.com">
+  <img align="center" alt="HTML5" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+  <img align="center" alt="CSS3" height="30" width="40" src="https://githubusercontent.com">
+</div>
+
 
 
 > Projeto prático desenvolvido durante a formação em **Fundamentos de Computação em Nuvem** da **Escola da Nuvem**, focado na hospedagem de uma página web estática utilizando armazenamento em nuvem escalável e políticas granulares de controle de acesso.
