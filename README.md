@@ -68,13 +68,13 @@ Inicialmente, a arquitetura foi desenhada para utilizar o **Amazon CloudFront** 
 > *Nota: Como o projeto foi executado no ambiente de laboratório educacional (AWS Academy/Canvas), os recursos são encerrados automaticamente ao fim da sessão. As capturas abaixo comprovam o provisionamento e funcionamento da arquitetura.*
 
 ### 1. Aplicação no ar via S3 Website Endpoint
-![Aplicação no ar](./prints/site-s3.png)
+![Aplicação no ar](prints/site-s3.png.png)
 
 ### 2. Bucket Policy de Leitura Aplicada
 ![Bucket Policy S3](prints/s3-policy.png.png)
 
 ### 3. Static Website Hosting Ativado
-![Static Website Hosting](prints/s3-properties.png)
+![Static Website Hosting](prints/s3-properties.png.png)
 
 ---
 
