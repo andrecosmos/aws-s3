@@ -2,8 +2,8 @@
 ![AWS](https://img.shields.io)
 
 ![AWS](https://shields.io)
-![Amazon S3](https://shields.io)
-![HTML5](https://shields.io)
+![Amazon S3](https://img.shields.io)
+![HTML5](https://img.shields.io)
 ![CSS3](https://shields.io)
 
 
