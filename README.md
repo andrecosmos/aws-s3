@@ -74,7 +74,7 @@ Inicialmente, a arquitetura foi desenhada para utilizar o **Amazon CloudFront** 
 ![Bucket Policy S3](./prints/s3-policy.png)
 
 ### 3. Static Website Hosting Ativado
-![Static Website Hosting](./prints/s3-properties.png)
+![Static Website Hosting](prints/s3-properties.png)
 
 ---
 
