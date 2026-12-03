@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS Cloud Lab | Arquitetura Amazon S3</title>
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --card-bg: #1e293b;
+            --aws-orange: #ff9900;
+            --aws-blue: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --success: #22c55e;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #334155;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(34, 197, 94, 0.15);
+            color: var(--success);
+            padding: 0.35rem 0.9rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            border: 1px solid rgba(34, 197, 94, 0.3);
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--success);
+            border-radius: 50%;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.4; }
+            100% { opacity: 1; }
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        h1 span {
+            color: var(--aws-orange);
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+        }
+
+        /* Diagrama Visual em CSS */
+        .architecture-flow {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-bottom: 2rem;
+            border: 1px solid #334155;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .node {
+            flex: 1;
+            min-width: 160px;
+            text-align: center;
+            padding: 1rem;
+            background: var(--bg-dark);
+            border-radius: 8px;
+            border: 1px solid #475569;
+        }
+
+        .node strong {
+            display: block;
+            color: var(--aws-orange);
+            margin-bottom: 0.25rem;
+        }
+
+        .node span {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .arrow {
+            color: var(--aws-blue);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        /* Cards de Detalhes */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 12px;
+            border: 1px solid #334155;
+        }
+
+        .card h3 {
+            color: var(--aws-blue);
+            margin-bottom: 0.75rem;
+            font-size: 1.1rem;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* Rodapé com Call to Action */
+        footer {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid #334155;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--aws-orange);
+            color: #0f172a;
+            font-weight: 700;
+            text-decoration: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            transition: transform 0.2s, opacity 0.2s;
+            margin-top: 0.75rem;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 650px) {
+            .arrow { transform: rotate(90deg); width: 100%; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="badge">
+                <span class="dot"></span> Infraestrutura Ativa na AWS
+            </div>
+            <h1>Hospedagem Serverless com <span>Amazon S3</span></h1>
+            <p class="subtitle">Laboratório prático desenvolvido durante a formação na Escola da Nuvem</p>
+        </header>
+
+        <!-- Fluxo da Arquitetura -->
+        <section class="architecture-flow">
+            <div class="node">
+                <strong>1. Usuário (HTTP)</strong>
+                <span>Requisição web via navegador</span>
+            </div>
+            <div class="arrow">➔</div>
+            <div class="node">
+                <strong>2. Bucket Policy (IAM)</strong>
+                <span>Permissão granular s3:GetObject</span>
+            </div>
+            <div class="arrow">➔</div>
+            <div class="node">
+                <strong>3. Amazon S3</strong>
+                <span>Static Website Hosting</span>
+            </div>
+        </section>
+
+        <!-- Pilares Técnicos -->
+        <section class="grid">
+            <div class="card">
+                <h3>🔒 Controle de Acesso</h3>
+                <p>Configuração de Bucket Policy (JSON) liberando exclusivamente a leitura pública (<code>s3:GetObject</code>), mantendo bloqueadas ações de escrita ou exclusão.</p>
+            </div>
+            <div class="card">
+                <h3>🔄 Adaptação de Arquitetura</h3>
+                <p>Solução reestruturada para Static Website Hosting nativo do S3 após identificar restrições de permissão (IAM/SCP) ao serviço CloudFront no ambiente sandbox.</p>
+            </div>
+            <div class="card">
+                <h3>💰 Eficiência Serverless</h3>
+                <p>Hospedagem de aplicação estática sem necessidade de provisionar ou gerenciar servidores virtuais (EC2), reduzindo custos e complexidade operacional.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p class="subtitle">Implementado por <strong>[Seu Nome Aqui]</strong></p>
+            <!-- Substitua o # pelo link do seu portfólio principal -->
+            <a href="#" target="_blank" class="btn">Acessar Meu Portfólio Completo ↗</a>
+        </footer>
+    </div>
+
+</body>
+</html>
