@@ -1,10 +1,10 @@
 # ☁️ Hospedagem Serverless na AWS com Amazon S3 (Static Website Hosting)
-![AWS](https://img.shields.io)
 
-![AWS](https://shields.io)
-![Amazon S3](https://img.shields.io)
-![HTML5](https://img.shields.io)
-![CSS3](https://shields.io)
+![AWS](img.shields.io/badge/AWS-Cloud-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Amazon S3](img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![HTML5](img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
 
 
 > Projeto prático desenvolvido durante a formação em **Fundamentos de Computação em Nuvem** da **Escola da Nuvem**, focado na hospedagem de uma página web estática utilizando armazenamento em nuvem escalável e políticas granulares de controle de acesso.
