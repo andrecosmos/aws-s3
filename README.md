@@ -97,4 +97,4 @@ Inicialmente, a arquitetura foi desenhada para utilizar o **Amazon CloudFront** 
 
 Desenvolvido por **Andre Cosmos**  
 🔗 [Acesse meu Portfólio Completo] (https://portfolio-react-henna-beta.vercel.app/) | 💼 [LinkedIn](https://www.linkedin.com/in/andre-cosmos/)
-"# aws-s3" 
+
